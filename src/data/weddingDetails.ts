@@ -107,8 +107,8 @@ export const WEDDING_DATA = {
       },
       {
         id: 'baarat',
-        name: 'Baarat',
-        time: '5:30 PM',
+        name: 'Baarat Swaagat',
+        time: '8:30 PM',
         period: 'evening',
         themeLabel: 'Royal Wedding Procession',
         description:
